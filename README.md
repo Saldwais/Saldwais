@@ -14,6 +14,16 @@ I build and test systems at the intersection of hardware, software, and applied 
 | [Human–robot bottle handoff](https://github.com/Saldwais/maker-arm-bottle-handoff) | Hackathon experiment with robot manipulation, multiple cameras, and a human handoff. | Recorded demonstration and test notes; not a validated success rate. |
 | [DARK ROAD](https://github.com/Saldwais/DARK-ROAD) | Browser-based game experiment with story, exploration, and interaction. | Public playable showcase, not open-source game code. |
 
+## New reproducibility tools
+
+The following standalone MIT-licensed tools run offline on a laptop without API keys. The counts are verified local unit/CLI tests, not real-world performance claims.
+
+| Tool | Purpose | Local tests |
+|---|---|---:|
+| [AgentToolBench](https://github.com/Saldwais/AgentToolBench) | Compare tool-call allow/deny/approval decisions against synthetic offline fixtures. | 56 |
+| [RoboDatasetDoctor](https://github.com/Saldwais/RoboDatasetDoctor) | Flag timestamp gaps, missing camera/action metadata, duplicate frames and user-defined out-of-range values in exported robot demonstrations. | 47 |
+| [MaterialsDataDoctor](https://github.com/Saldwais/MaterialsDataDoctor) | Normalize measurement units, check uncertainty and repeats, and report data lineage for materials CSV records. | 41 |
+
 ## Research
 
 - Ph.D. in Mechanical Engineering, University of Illinois Chicago (2025).
