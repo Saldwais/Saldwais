@@ -1,16 +1,26 @@
-## Hi there 👋
+# Saleh Aldwais, Ph.D.
 
-<!--
-**Saldwais/Saldwais** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mechanical engineer · Physical AI · Robotics · Agent reliability · Materials science**
 
-Here are some ideas to get you started:
+I build and test systems at the intersection of hardware, software, and applied research. My work spans materials characterization, robot perception and control prototypes, and tools for inspecting the actions of AI agents.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | What it does | Evidence / status |
+|---|---|---|
+| [AgentBoss](https://github.com/Saldwais/AgentBoss) | Python supervision gateway for tool-using AI agents, with approvals, policy checks, evidence and audit reports. | MIT-licensed developer preview; run the documented tests and examples. |
+| [RoboPilot](https://github.com/Saldwais/robopilot) | Local, phone-friendly robotics control and camera interface; ROS 2 exploration. | Prototype; hardware validation remains in progress. |
+| [RoboRecognizer](https://github.com/Saldwais/RoboRecognizer) | Object recognition and natural-language summaries for robot-camera views. | Local computer-vision experiment with clearly stated limitations. |
+| [Human–robot bottle handoff](https://github.com/Saldwais/maker-arm-bottle-handoff) | Hackathon experiment with robot manipulation, multiple cameras, and a human handoff. | Recorded demonstration and test notes; not a validated success rate. |
+| [DARK ROAD](https://github.com/Saldwais/DARK-ROAD) | Browser-based game experiment with story, exploration, and interaction. | Public playable showcase, not open-source game code. |
+
+## Research
+
+- Ph.D. in Mechanical Engineering, University of Illinois Chicago (2025).
+- Research: thin films, coatings, materials characterization, experimental methods, and computer vision.
+- [Google Scholar and publications](https://scholar.google.com/citations?hl=en&user=YcPbWpq3By8C)
+
+## Engineering principles
+
+Reproducible experiments, transparent limitations, measurable results, and useful tools that others can run and improve. I welcome technical feedback, bug reports, and collaboration through the project repositories.
+
