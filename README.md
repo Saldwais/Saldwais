@@ -41,6 +41,24 @@ Ten practical, independent tools that address **specific measurable parts** of t
 | Simulation-to-reality gap | [SimRealAudit](https://github.com/Saldwais/SimRealAudit) | Compare time-aligned simulated and observed numeric trajectories; quantify errors and lag. | [68 passed](https://github.com/Saldwais/SimRealAudit/actions/runs/52039599335) |
 | Design-to-manufacturing handoff | [DesignReady](https://github.com/Saldwais/DesignReady) | Audit requirements, revision-specific verification evidence and manufacturing readiness records. | [41 passed](https://github.com/Saldwais/DesignReady/actions/runs/52039597357) |
 
+## External datasets and live local-model validation
+
+**December 27, 2026 UTC.** Beyond the automated unit suites, all ten toolkit programs have now been executed against real external recordings, published experiment/agent records, real trained models, or a live local-model integration. MaterialsDataDoctor was also evaluated on published laboratory observations. These are focused tests with distinct metrics and limitations, **not** universal accuracy, real-world deployment, or certification claims. Failed or mismatched outcomes are recorded as evidence, not hidden.
+
+| Project | Reproducible evidence and observed result |
+|---|---|
+| [RackThermalBudget](https://github.com/Saldwais/RackThermalBudget/blob/main/validation/mlperf-recorded-ac-power.md) | 4,186 archived real AC power samples; held-out within-run energy error 0.59–2.36%; cooling/PUE not measured. |
+| [AIComputeBudget](https://github.com/Saldwais/AIComputeBudget/blob/main/validation/pretrained-cpu-decode.md) | Real CPU decode with pretrained GPT-Neo: weight/KV bytes matched; ideal throughput estimate overpredicted measured speed 6.46–8.35×. This is a documented limitation, not a speed pass. |
+| [InferenceCostLens](https://github.com/Saldwais/InferenceCostLens/blob/main/validation/swe-agent-historical-cost.md) | 12 external GPT-4 trajectories, 205 source calls; recomputed historical aggregate estimate $23.43900 matches recorded estimates (not invoice). |
+| [TaskCheck](https://github.com/Saldwais/TaskCheck/blob/main/validation/swe-agent-external-traces.md) | 12 external trajectories; 6 resolved/6 unresolved correctly represented using supplied official outcomes; flagged 2 cost-budget overruns and 6 missing-evidence controls. |
+| [AgentBoss](https://github.com/Saldwais/AgentBoss/blob/main/validation/local-model.md) | Live Qwen2.5-0.5B CPU integration; 6/6 model-driven scenarios and separate injected unknown-tool control; 21 verified audit entries in final run. Public Basic only. |
+| [AbstentionEval](https://github.com/Saldwais/AbstentionEval/blob/main/validation/uci-sms-calibration.md) | Actual trained SMS classifier, 1,032 held-out messages; selective error 0.322% at 90.21% coverage (not an LLM factuality test). |
+| [TraceLens](https://github.com/Saldwais/TraceLens/blob/main/validation/uci-digits-ablation.md) | 23,040 paired feature-ablation observations on real digit datasets; identical control zero drift; independent fits flagged 54 features. |
+| [RoboDatasetDoctor](https://github.com/Saldwais/RoboDatasetDoctor/blob/main/validation/sage-so101-real-recordings.md) | 23,479 real recorded rows across LeRobot and SAGE; audit found no selected original tabular issues and detected controlled corruption. Images not evaluated. [LeRobot report](https://github.com/Saldwais/RoboDatasetDoctor/blob/main/validation/lerobot-public-recordings.md). |
+| [SimRealAudit](https://github.com/Saldwais/SimRealAudit/blob/main/validation/sage-so101-heldout-replay.md) | 57,228 real measured/estimated axis pairs per reference; simple held-out replay model exceeded illustrative tolerance 2,187 times; mismatch identified, not full physics validation. |
+| [DesignReady](https://github.com/Saldwais/DesignReady/blob/main/validation/openflexure-block-stage.md) | Open hardware public documentary audit correctly refused current-release readiness using earlier-revision experimental evidence; 2/7 defined requirements covered. Not a hardware quality judgment. |
+| [MaterialsDataDoctor](https://github.com/Saldwais/MaterialsDataDoctor/blob/main/validation/zenodo-nbn-wafer-thickness.md) | 21 published wafer thickness records accepted; 42 warnings about single observations and missing independently established absolute uncertainty. |
+
 ## Research
 
 - Ph.D. in Mechanical Engineering, University of Illinois Chicago (2025).
