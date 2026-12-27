@@ -4,6 +4,33 @@
 
 I build and test systems at the intersection of hardware, software, and applied research. My work spans materials characterization, robot perception and control prototypes, and tools for inspecting the actions of AI agents.
 
+## Project gallery
+
+I identify engineering and AI gaps, build practical tools to address them, and test the results. Select a project cover to explore its README, scope and evidence. Illustrations are conceptual marketing graphics, not product screenshots or validation results.
+
+### AI agent governance and reliability
+
+| Projects | Projects |
+|---|---|
+| [![AgentBoss project cover](https://raw.githubusercontent.com/Saldwais/AgentBoss/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/AgentBoss) | [![AgentToolBench project cover](https://raw.githubusercontent.com/Saldwais/AgentToolBench/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/AgentToolBench) |
+| [![TaskCheck project cover](https://raw.githubusercontent.com/Saldwais/TaskCheck/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/TaskCheck) | [![AbstentionEval project cover](https://raw.githubusercontent.com/Saldwais/AbstentionEval/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/AbstentionEval) |
+| [![TraceLens project cover](https://raw.githubusercontent.com/Saldwais/TraceLens/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/TraceLens) | [![InferenceCostLens project cover](https://raw.githubusercontent.com/Saldwais/InferenceCostLens/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/InferenceCostLens) |
+
+### AI infrastructure and engineering validation
+
+| Projects | Projects |
+|---|---|
+| [![AIComputeBudget project cover](https://raw.githubusercontent.com/Saldwais/AIComputeBudget/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/AIComputeBudget) | [![RackThermalBudget project cover](https://raw.githubusercontent.com/Saldwais/RackThermalBudget/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/RackThermalBudget) |
+| [![DesignReady project cover](https://raw.githubusercontent.com/Saldwais/DesignReady/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/DesignReady) | [![MaterialsDataDoctor project cover](https://raw.githubusercontent.com/Saldwais/MaterialsDataDoctor/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/MaterialsDataDoctor) |
+
+### Robotics and interactive systems
+
+| Projects | Projects |
+|---|---|
+| [![RoboDatasetDoctor project cover](https://raw.githubusercontent.com/Saldwais/RoboDatasetDoctor/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/RoboDatasetDoctor) | [![SimRealAudit project cover](https://raw.githubusercontent.com/Saldwais/SimRealAudit/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/SimRealAudit) |
+| [![RoboPilot project cover](https://raw.githubusercontent.com/Saldwais/robopilot/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/robopilot) | [![RoboRecognizer project cover](https://raw.githubusercontent.com/Saldwais/RoboRecognizer/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/RoboRecognizer) |
+| [![Maker Arm project cover](https://raw.githubusercontent.com/Saldwais/maker-arm-bottle-handoff/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/maker-arm-bottle-handoff) | [![DARK ROAD project cover](https://raw.githubusercontent.com/Saldwais/DARK-ROAD/main/docs/marketing/project-cover.jpg)](https://github.com/Saldwais/DARK-ROAD) |
+
 ## Featured projects
 
 | Project | What it does | Evidence / status |
