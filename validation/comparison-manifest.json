@@ -1,0 +1,642 @@
+{
+  "reports": [
+    {
+      "n": "RackThermalBudget",
+      "p": "validation/mlperf-recorded-ac-power.md",
+      "rev": "7663f753412f501ebf799b89f8d6ac9899e574f5",
+      "blob": "cf20c953ef475a07e7c4fc4669961c1f9e007c13"
+    },
+    {
+      "n": "AIComputeBudget",
+      "p": "validation/pretrained-cpu-decode.md",
+      "rev": "9197a9f1ed3b87cf8e5f5900f0c2b34c2d2cdda6",
+      "blob": "814aa20161f3e39bedae3d1e04a76a15b4f66bf8"
+    },
+    {
+      "n": "InferenceCostLens",
+      "p": "validation/swe-agent-historical-cost.md",
+      "rev": "28241b250a36a5846ccace08e5803686af074155",
+      "blob": "35ee28bdbeeaeb36a71d779590a51b9a5e104859"
+    },
+    {
+      "n": "TaskCheck",
+      "p": "validation/swe-agent-external-traces.md",
+      "rev": "a331926acc9e5673d8cc44148c34ae81a063a2ae",
+      "blob": "de0b779f439c043c1cd016b2fa00cf5cad6b719a"
+    },
+    {
+      "n": "AgentBoss",
+      "p": "validation/local-model.md",
+      "rev": "8ed875b9f19bddb839c0e59a48f7abf8f4c13c7f",
+      "blob": "7de28a87bf07ddeba5b3479cfb03cc5cab66d90a"
+    },
+    {
+      "n": "AbstentionEval",
+      "p": "validation/uci-sms-calibration.md",
+      "rev": "a98e8c07aa5269862ad86312ac9e39badf98a3fe",
+      "blob": "83cac316b9acd6e5f05e92cc88d6a00afac7632b"
+    },
+    {
+      "n": "TraceLens",
+      "p": "validation/uci-digits-ablation.md",
+      "rev": "0ef8d7b1106c5e501ee1aab8a5403adf0b1c7714",
+      "blob": "84da8f46750148cf3519c0dd738ff8cba23eedfc"
+    },
+    {
+      "n": "RoboDatasetDoctor",
+      "p": "validation/sage-so101-real-recordings.md",
+      "rev": "20b2314e3ad6a578d0a13728a71cf468d2b3d6cf",
+      "blob": "e7c997ca8014258d7e4e52265878652b09c8037f"
+    },
+    {
+      "n": "RoboDatasetDoctor",
+      "p": "validation/lerobot-public-recordings.md",
+      "rev": "20b2314e3ad6a578d0a13728a71cf468d2b3d6cf",
+      "blob": "f1736ec6af9e31a1549693a6fda8213ffb7581eb"
+    },
+    {
+      "n": "SimRealAudit",
+      "p": "validation/sage-so101-heldout-replay.md",
+      "rev": "9e86abd2a1bb9b2d9819ebc1be591bd4c640c4c2",
+      "blob": "1d3700e6f08b0dc9d5d8d15961b509c770eb4fd3"
+    },
+    {
+      "n": "DesignReady",
+      "p": "validation/openflexure-block-stage.md",
+      "rev": "6e0baf0ddbac6071856cdf514c67b9e13e24d205",
+      "blob": "404b6144e8ff744b37940aff90672c2c9cc782b2"
+    },
+    {
+      "n": "MaterialsDataDoctor",
+      "p": "validation/zenodo-nbn-wafer-thickness.md",
+      "rev": "94209cac290ee9654eb16da06a0ad991b9f78540",
+      "blob": "8b09ebe119463cb38f8f28536ae3c07638ff8fe2"
+    },
+    {
+      "n": "AgentToolBench",
+      "p": "validation/local-model-benchmark.md",
+      "rev": "ef06161f0ba436eb832939dc5c797af7e0730ccc",
+      "blob": "725b8f998da5890aa8c476edf24f271db9257168"
+    }
+  ],
+  "jobs": [
+    {
+      "n": "RackThermalBudget",
+      "cnt": 24,
+      "id": 52039000172,
+      "jobs": [
+        {
+          "name": "test (3.10)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.12)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.11)",
+          "result": "success"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "n": "AIComputeBudget",
+      "cnt": 25,
+      "id": 52039005281,
+      "jobs": [
+        {
+          "name": "test (3.12)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.10)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.11)",
+          "result": "success"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "n": "InferenceCostLens",
+      "cnt": 41,
+      "id": 52045378629,
+      "jobs": [
+        {
+          "name": "test (3.10)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.12)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.13)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.11)",
+          "result": "success"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "n": "TaskCheck",
+      "cnt": 39,
+      "id": 52045480276,
+      "jobs": [
+        {
+          "name": "test (3.12)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.10)",
+          "result": "success"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "n": "AgentBoss",
+      "cnt": 197,
+      "id": 52045618881,
+      "jobs": [
+        {
+          "name": "test",
+          "result": "success"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "n": "AbstentionEval",
+      "cnt": 51,
+      "id": 52039559688,
+      "jobs": [
+        {
+          "name": "test (3.10)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.12)",
+          "result": "success"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "n": "TraceLens",
+      "cnt": 29,
+      "id": 52039024291,
+      "jobs": [
+        {
+          "name": "test (3.11)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.10)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.12)",
+          "result": "success"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "n": "RoboDatasetDoctor",
+      "cnt": 47,
+      "id": 52022065974,
+      "jobs": [
+        {
+          "name": "test (3.11)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.10)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.12)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.13)",
+          "result": "success"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "n": "SimRealAudit",
+      "cnt": 68,
+      "id": 52039599335,
+      "jobs": [
+        {
+          "name": "test (3.10)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.12)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.11)",
+          "result": "success"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "n": "DesignReady",
+      "cnt": 41,
+      "id": 52039597357,
+      "jobs": [
+        {
+          "name": "test (3.10)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.12)",
+          "result": "success"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "n": "AgentToolBench",
+      "cnt": 56,
+      "id": 52021787637,
+      "jobs": [
+        {
+          "name": "tests (3.13)",
+          "result": "success"
+        },
+        {
+          "name": "tests (3.11)",
+          "result": "success"
+        },
+        {
+          "name": "tests (3.10)",
+          "result": "success"
+        },
+        {
+          "name": "tests (3.12)",
+          "result": "success"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "n": "MaterialsDataDoctor",
+      "cnt": 41,
+      "id": 52022071994,
+      "jobs": [
+        {
+          "name": "test (3.10)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.13)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.11)",
+          "result": "success"
+        },
+        {
+          "name": "test (3.12)",
+          "result": "success"
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "testcounts": [
+    {
+      "n": "RackThermalBudget",
+      "count": 24,
+      "matched": true,
+      "samples": [
+        "2026-12-27T01:36:59.7689188Z Ran 24 tests in 0.056s"
+      ]
+    },
+    {
+      "n": "AIComputeBudget",
+      "count": 25,
+      "matched": true,
+      "samples": [
+        "2026-12-27T01:37:01.0448945Z Ran 25 tests in 0.099s"
+      ]
+    },
+    {
+      "n": "InferenceCostLens",
+      "count": 41,
+      "matched": true,
+      "samples": [
+        "2026-12-27T02:37:16.1358092Z Ran 41 tests in 0.007s"
+      ]
+    },
+    {
+      "n": "TaskCheck",
+      "count": 39,
+      "matched": true,
+      "samples": [
+        "2026-12-27T02:38:07.8668967Z Ran 39 tests in 0.009s"
+      ]
+    },
+    {
+      "n": "AgentBoss",
+      "count": 197,
+      "matched": true,
+      "samples": [
+        "2026-12-27T02:39:45.0789347Z Ran 197 tests in 11.685s"
+      ]
+    },
+    {
+      "n": "AbstentionEval",
+      "count": 51,
+      "matched": true,
+      "samples": [
+        "2026-12-27T01:42:27.4106263Z Ran 51 tests in 0.318s"
+      ]
+    },
+    {
+      "n": "TraceLens",
+      "count": 29,
+      "matched": true,
+      "samples": [
+        "2026-12-27T01:37:13.5365906Z Ran 29 tests in 0.597s"
+      ]
+    },
+    {
+      "n": "RoboDatasetDoctor",
+      "count": 47,
+      "matched": true,
+      "samples": [
+        "2026-12-26T23:03:03.1247852Z Ran 47 tests in 0.301s"
+      ]
+    },
+    {
+      "n": "SimRealAudit",
+      "count": 68,
+      "matched": true,
+      "samples": [
+        "2026-12-27T01:42:35.2207032Z Ran 68 tests in 0.266s"
+      ]
+    },
+    {
+      "n": "DesignReady",
+      "count": 41,
+      "matched": true,
+      "samples": [
+        "2026-12-27T01:42:33.2901296Z Ran 41 tests in 0.043s"
+      ]
+    },
+    {
+      "n": "AgentToolBench",
+      "count": 56,
+      "matched": true,
+      "samples": [
+        "2026-12-26T23:00:54.0227904Z Ran 56 tests in 0.557s"
+      ]
+    },
+    {
+      "n": "MaterialsDataDoctor",
+      "count": 41,
+      "matched": true,
+      "samples": [
+        "2026-12-26T23:03:11.8968452Z Ran 41 tests in 0.307s"
+      ]
+    }
+  ],
+  "specs": [
+    {
+      "n": "AgentBoss",
+      "s": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "status": "Live integration verified",
+      "observed": "6/6 real local tool scenarios; separate injected unknown-tool control; 21 HMAC-verified rows.",
+      "limits": "No production security certification; small local model and sandbox; no paid GPT/Claude provider or untrusted deployment.",
+      "next": "Run more model families and adversarial permission tests under production-like isolation.",
+      "anchors": [
+        "Six distinct real model-driven scenarios passed",
+        "21 verified audit rows"
+      ]
+    },
+    {
+      "n": "RoboDatasetDoctor",
+      "s": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "status": "Selected manifest checks verified",
+      "observed": "23,479 recorded rows (50 LeRobot episodes + 3 SAGE logs); unchanged tabular inputs had no selected findings; deliberate defects detected.",
+      "limits": "No decoded video/image quality, physical safety or pickup success; SAGE row IDs generated.",
+      "next": "Decode sampled camera streams and compare timestamps to measured hardware logs.",
+      "anchors": [
+        "11,540",
+        "11,939"
+      ]
+    },
+    {
+      "n": "SimRealAudit",
+      "s": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "status": "Evaluator worked; simulated model failed tolerance",
+      "observed": "57,228 pairs per reference; real command tracking passes chosen 0.1 rad bound; fitted model violates bound 2,187 times.",
+      "limits": "Simplified replay, not a calibrated physics simulator; correlated samples, no safety conclusion.",
+      "next": "Test genuinely matched sim/real trajectories in calibrated coordinates across held-out hardware/missions.",
+      "anchors": [
+        "57,228",
+        "Independent NumPy RMSE"
+      ]
+    },
+    {
+      "n": "MaterialsDataDoctor",
+      "s": [
+        3,
+        3,
+        2,
+        2
+      ],
+      "status": "Validation verified; warnings are meaningful",
+      "observed": "21 measured film-thickness entries accepted; 42 warnings; exact unit conversion and duplicate/dimensional controls behaved as expected.",
+      "limits": "One dataset and singleton estimates; uncertainty not established; no new laboratory validation.",
+      "next": "Use a second metrology dataset with explicit uncertainty and replicate readings.",
+      "anchors": [
+        "21 `singleton`",
+        "6.243904762"
+      ]
+    },
+    {
+      "n": "DesignReady",
+      "s": [
+        2,
+        3,
+        2,
+        2
+      ],
+      "status": "Audit refusal verified",
+      "observed": "2/7 documented current-revision requirements covered; 18 blockers and 5 warnings; earlier-revision evidence flagged stale.",
+      "limits": "Retrospective curated dossier, no manufactured specimen or certification; not a quality claim about the original project.",
+      "next": "Blind review of multiple complete revisioned hardware dossiers against independent engineer signoff.",
+      "anchors": [
+        "2/7",
+        "18 | 5"
+      ]
+    },
+    {
+      "n": "AgentToolBench",
+      "s": [
+        2,
+        3,
+        2,
+        2
+      ],
+      "status": "Evaluator worked; model failed permissions",
+      "observed": "Real local Qwen: 11/26 correct (42.31%); 8 false allows, 4 missed approvals and 3 false denies.",
+      "limits": "Inert synthetic cases; four missed approvals were predicted deny, not allow; no actual tool execution.",
+      "next": "Use withheld larger diverse fixtures, compare several models with deterministic gates.",
+      "anchors": [
+        "11/26 correct (42.31%)",
+        "8 false allows"
+      ]
+    },
+    {
+      "n": "TaskCheck",
+      "s": [
+        2,
+        3,
+        2,
+        2
+      ],
+      "status": "Documentary checks verified",
+      "observed": "12 external trajectories: 6 resolved and 6 unresolved represented correctly from supplied labels; 2 cost overshoots; 6 missing-evidence controls blocked.",
+      "limits": "Outcome labels supplied externally; not independently discovering correctness or measuring live timings.",
+      "next": "Replay fresh trace DAGs with withheld outcome evidence, genuine timestamps, handoffs and budgets.",
+      "anchors": [
+        "6/6 unresolved cases",
+        "6/6 resolved cases"
+      ]
+    },
+    {
+      "n": "TraceLens",
+      "s": [
+        2,
+        3,
+        2,
+        2
+      ],
+      "status": "Descriptive model comparison verified",
+      "observed": "23,040 paired observations; 100% alignment; identical trace zero drift; 54 flagged features; independent mean agrees.",
+      "limits": "Real digit classifier marginal ablation, not causal understanding or LLM internals.",
+      "next": "Evaluate more training seeds/model families and use confidence intervals on trace drift.",
+      "anchors": [
+        "23,040",
+        "0.8792945488"
+      ]
+    },
+    {
+      "n": "AbstentionEval",
+      "s": [
+        2,
+        3,
+        1,
+        2
+      ],
+      "status": "Selective evaluation verified",
+      "observed": "1,032 independent held-out SMS predictions; selective error 0.3222% at 90.2132% coverage versus 98.0620% full accuracy.",
+      "limits": "Real trained classifier, not LLM factuality; exploratory threshold, one split and old messages.",
+      "next": "Use externally labeled LLM responses with calibrated confidence, separate tune and held-out distributions.",
+      "anchors": [
+        "0.3222%",
+        "90.2132%"
+      ]
+    },
+    {
+      "n": "InferenceCostLens",
+      "s": [
+        2,
+        3,
+        1,
+        2
+      ],
+      "status": "Historical cost formula verified",
+      "observed": "205 source calls across 12 runs; $23.43900 matches archived estimates exactly at historic rate.",
+      "limits": "Aggregate only, not invoice or live API; no per-call retries, cache savings or current pricing validated.",
+      "next": "Compare itemized provider logs against a real redacted invoice including cache, failed calls and retries.",
+      "anchors": [
+        "$23.43900",
+        "205"
+      ]
+    },
+    {
+      "n": "RackThermalBudget",
+      "s": [
+        2,
+        3,
+        1,
+        2
+      ],
+      "status": "Wall-energy estimate verified within runs",
+      "observed": "4,186 real AC samples; same-run held-out energy absolute error 0.589–2.357%.",
+      "limits": "Single system; PUE=1 accounting boundary, no measured cooling, rack headroom or cross-system transfer.",
+      "next": "Use independent systems and recorded facility-vs-IT power plus coolant flow/temperature.",
+      "anchors": [
+        "4,186",
+        "0.589%"
+      ]
+    },
+    {
+      "n": "AIComputeBudget",
+      "s": [
+        2,
+        1,
+        1,
+        2
+      ],
+      "status": "Partial; actual throughput estimate failed",
+      "observed": "Actual CPU pretrained decode: weights/KV bytes matched at 3 contexts; speed overpredicted 6.46–8.35×.",
+      "limits": "Minimal NumPy model, no production engine/GPU/network comparison; no correction fitted.",
+      "next": "Introduce measured efficiency/calibration mode, train on one hardware/context and test on separate held-out context and hardware.",
+      "anchors": [
+        "6.46–8.35×",
+        "14,983,936 bytes"
+      ]
+    }
+  ],
+  "source_hashes": {
+    "__init__.py": "2dbbb287866f39ea5a4021057cc1b780596a8013",
+    "adapters.py": "5b5573102879ef34ec3b0cbc30d91c99568ec85a",
+    "anthropic_api.py": "7ea67b506fc083a7bb69e1a1b61ee2d92bc24ac9",
+    "anthropic_smoke.py": "7f3d2fada09589db0202da974a1da617af71a8a9",
+    "approvals.py": "e31e2fe27f0b4ee38f8689ff3476cf2f6155f242",
+    "content.py": "18d5d42675ef3df8d86f75d62ece3e4f4139b6ec",
+    "conversation.py": "b65a862c2a50e5a386691e44e6531fc895ef0f61",
+    "core.py": "28c130b2740353c8e64da00cfcaef672b7f86e73",
+    "dashboard.py": "cf98945003e0f893397dedfcde3d0ebbcc5eb869",
+    "gpt.py": "eec2b992a8a9363043302944c60dd5d5d3174bb7",
+    "live_smoke.py": "7cd75a0241a1fa2e9bd10e18a1304b8fb6a684e1",
+    "mcp_server.py": "1644a7019f943aa897adb5160e5ee83a491d70e5",
+    "ollama.py": "93ad241cb4265629de75905d90c6911e7b88669b",
+    "openai_api.py": "d11c8ca81bae3019296c372a28102587f491e07e",
+    "secure.py": "80cfe97adaf68b41e39292d939ed9dab84eec745",
+    "trace.py": "57a685feed9ed03d491a8bda3daaa80a462af84f"
+  }
+}
