@@ -12,6 +12,19 @@ The evidence snapshots were read using GitHub, with 13 pinned reports (12 projec
 - Separate intentional controls: rating without evidence and unregistered write call were both blocked, yielding **52 verified rows total**. No external writes or sends through the gateway; the review process only wrote its temporary audit locally. No model API or GPU cost.
 - [Reproduction manifest](comparison-manifest.json) and [runner](compare.py) preserve the input review dimensions, pinned report hashes, CI snapshots and the bounded AgentBoss policies. CI snapshots record the verified result from the original reviewer; the runner verifies the report blobs and recorded evidence and does not independently refresh CI.
 
+### Replay the comparative audit
+
+From a fresh writable directory (Python 3.10+), download the pinned public AgentBoss package and use the report's runner and manifest from this repository:
+
+```sh
+git clone https://github.com/Saldwais/AgentBoss.git
+git -C AgentBoss checkout ca231af063b0ec15d24746c2cbc4ca67fe12541d
+git clone https://github.com/Saldwais/Saldwais.git
+python Saldwais/validation/compare.py AgentBoss
+```
+
+The original standalone direct-download replay completed successfully, and a separate replay using the cached, connector-fetched public documents produced identical audit counts and rating results. The optional `--reports-json` argument accepts a cache of exact report contents as an array of `{n,p,content}` objects; the pinned Git blob checks remain mandatory. The runner uses ephemeral audit keys and verifies the chain locally; it does not publish keys or assert that its recorded CI snapshots are current.
+
 ## Review rubric
 
 A score out of 10, based on this particular review:
