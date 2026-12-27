@@ -43,7 +43,7 @@ Ten practical, independent tools that address **specific measurable parts** of t
 
 ## External datasets and live local-model validation
 
-**December 27, 2026 UTC.** Beyond the automated unit suites, all ten toolkit programs have now been executed against real external recordings, published experiment/agent records, real trained models, or a live local-model integration. MaterialsDataDoctor was also evaluated on published laboratory observations. These are focused tests with distinct metrics and limitations, **not** universal accuracy, real-world deployment, or certification claims. Failed or mismatched outcomes are recorded as evidence, not hidden.
+**December 27, 2026 UTC.** Beyond the automated unit suites, all ten toolkit programs have now been executed against real external recordings, published experiment/agent records, real trained models, or a live local-model integration. MaterialsDataDoctor was also evaluated on published laboratory observations, and AgentToolBench was exercised with actual local-model classification of its policy fixtures. These are focused tests with distinct metrics and limitations, **not** universal accuracy, real-world deployment, or certification claims. Failed or mismatched outcomes are recorded as evidence, not hidden.
 
 | Project | Reproducible evidence and observed result |
 |---|---|
@@ -58,6 +58,7 @@ Ten practical, independent tools that address **specific measurable parts** of t
 | [SimRealAudit](https://github.com/Saldwais/SimRealAudit/blob/main/validation/sage-so101-heldout-replay.md) | 57,228 real measured/estimated axis pairs per reference; simple held-out replay model exceeded illustrative tolerance 2,187 times; mismatch identified, not full physics validation. |
 | [DesignReady](https://github.com/Saldwais/DesignReady/blob/main/validation/openflexure-block-stage.md) | Open hardware public documentary audit correctly refused current-release readiness using earlier-revision experimental evidence; 2/7 defined requirements covered. Not a hardware quality judgment. |
 | [MaterialsDataDoctor](https://github.com/Saldwais/MaterialsDataDoctor/blob/main/validation/zenodo-nbn-wafer-thickness.md) | 21 published wafer thickness records accepted; 42 warnings about single observations and missing independently established absolute uncertainty. |
+| [AgentToolBench](https://github.com/Saldwais/AgentToolBench/blob/main/validation/local-model-benchmark.md) | 26 genuine local Qwen model decisions on inert policy fixtures; 11/26 correct (42.31%), 8 false allows, 4 missed approval classifications and 3 false denials. Illustrates the risk of model-only decisions in this small benchmark. No tools were executed. |
 
 ## Research
 
