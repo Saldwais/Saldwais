@@ -4,12 +4,25 @@ import urllib.request, argparse
 parser=argparse.ArgumentParser()
 parser.add_argument("source",type=Path,help="Extracted pinned AgentBoss Basic source")
 parser.add_argument("--manifest",type=Path,default=Path(__file__).with_name("comparison-manifest.json"))
+parser.add_argument("--reports-json",type=Path,help="Optional cached array of {n,p,content}; Git blob checks still mandatory.")
 args=parser.parse_args()
 INPUT=json.loads(args.manifest.read_text(encoding="utf-8"))
-for r in INPUT["reports"]:
-    url="https://raw.githubusercontent.com/Saldwais/"+r["n"]+"/"+r["rev"]+"/"+r["p"]
-    with urllib.request.urlopen(url,timeout=40) as response:
-        r["content"]=response.read().decode("utf-8")
+if args.reports_json:
+    cached=json.loads(args.reports_json.read_text(encoding="utf-8"))
+    cache={(x["n"],x["p"]):x["content"] for x in cached}
+    if set(cache)!={(r["n"],r["p"]) for r in INPUT["reports"]}:
+        raise ValueError("Cached report set must exactly match manifest")
+    for r in INPUT["reports"]:
+        r["content"]=cache[r["n"],r["p"]]
+else:
+    from concurrent.futures import ThreadPoolExecutor
+    def fetch_pinned(r):
+        url="https://raw.githubusercontent.com/Saldwais/"+r["n"]+"/"+r["rev"]+"/"+r["p"]
+        with urllib.request.urlopen(url,timeout=40) as response:
+            return response.read().decode("utf-8")
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        for r,content in zip(INPUT["reports"],pool.map(fetch_pinned,INPUT["reports"])):
+            r["content"]=content
 # Public CI snapshots in manifest were verified by the reviewer, not fetched by this rerun.
 source=args.source.resolve()
 
