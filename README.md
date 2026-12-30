@@ -133,3 +133,17 @@ Eight named public projects or research datasets were used to exercise all twelv
 
 Reproducible experiments, transparent limitations, measurable results, and useful tools that others can run and improve. I welcome technical feedback, bug reports, and collaboration through the project repositories.
 
+## Run public project tests together
+
+Place checkouts of the public projects in one directory, keeping their repository names, then run:
+
+```sh
+python3 validation/run_portfolio_tests.py /path/to/checkouts --output /tmp/portfolio-tests.json
+python3 -m unittest discover -s validation -p 'test_*.py' -v
+```
+
+Use `--project TaskCheck` to select a project; repeat the option to select several. The runner does not clone or publish anything. Missing checkouts, failed tests, and projects with no discovered tests cause a nonzero exit code. AgentToolBench uses the sibling AgentBoss checkout. Install RoboDatasetDoctor's optional PyArrow dependency to include its Parquet test. DARK ROAD is hosted separately and is not included in this automated runner.
+
+## Latest verification
+
+On December 30, 2026, `python3 -m unittest discover -s validation -p 'test_*.py' -v`: **5/5 tests passed**. See [verification results](validation/2026-12-30-development.md). The runner checks existing local directories only. Counts do not establish real-world performance.
